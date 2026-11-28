@@ -1,0 +1,30 @@
+In X — Strategy
+v0.1 | 2026-11-28 | GPT-6.2
+Status: A APPROVED.
+
+AMBITION
+Create an endless interactive musical ensemble in the browser, integrating minimalist process music with electronic track form and supporting distinct listening and creative modes.
+
+RATIONALE
+Local pattern rules and ensemble interaction can generate evolving musical structure without fixed playback or a linear score.
+
+SCOPE
+Generative patterns, player coordination, musical sections, instrumentation, electronica, scenes, presets, notation and browser interaction. Original musical material; not a replay of existing works.
+
+APPROACH
+Generate related patterns and evolving sections under explicit musical rules. Expose meaningful controls and scene persistence; evaluate by listening, reproducibility and browser operation.
+
+ACTORS, ROLES, AUTHORITIES (ARA)
+A sets musical and product direction. Proposed: H coordinates; B implements and designs sound; R checks functional behavior and musical constraints; S maintains the accessible application. Listener/player controls are part of the product, not project authority.
+
+STOCKS, FLOWS, TRANSFORMATIONS (SFT)
+Stocks: source code, instrument assets, seed patterns, scenes and presets. Flows: seeds and live controls to pattern generation to ensemble scheduling to audio. Transformations: mutation, selection, coordination, synthesis and mixing.
+
+PRINCIPLES
+Original material, musical coherence with variation, meaningful interaction, transparent scene configuration and minimal technical friction.
+
+CONSTRAINTS
+Browser-native HTML/JavaScript and Web Audio; no build step or dependencies in current architecture. Respect instrument asset and music rights.
+
+ENDPOINT
+A stable, playable, musically convincing instrument supporting sustained listening and intentional creative interaction. Continue as an evolving instrument; no terminal release or commercial objective established.
